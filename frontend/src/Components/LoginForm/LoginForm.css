@@ -1,0 +1,55 @@
+.login-form-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+    width: 60vw;
+    margin: 0 auto;
+    padding: 20px 0px;
+}
+
+.login-form-main>form {
+    background: linear-gradient(to right, rgb(216, 169, 177), rgb(237, 237, 106));
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    border-radius: 10px;
+}
+
+.login-form-main>form>h2 {
+    color: white;
+    font-size: xx-large;
+}
+
+.login-form-main>form>input {
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    text-align: center;
+    font-size: large;
+}
+
+button {
+    width: 120px;
+    height: 30px;
+    font-size: larger;
+    font-weight: 400;
+    color: grey;
+    border: none;
+    border-radius: 20px;
+}
+
+button:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+} 
+
+a {
+    text-decoration: none;
+    color: rgb(96, 0, 96);
+    font-size: large;
+}

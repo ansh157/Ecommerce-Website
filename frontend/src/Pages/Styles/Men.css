@@ -1,0 +1,17 @@
+.men-main {
+  width: 100%;
+  display: flex;
+  justify-content: center;   /* centers the inner container */
+  margin-top: 50px;         /* if nav is fixed */
+}
+
+.men-product-display {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1200px;         /* ✅ keeps grid centered */
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  padding-left: 40px;
+}

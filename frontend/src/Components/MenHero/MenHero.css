@@ -1,0 +1,59 @@
+.menHero-main {
+    background-image: url("../../assets/menHero.jpg");
+    height: 600px;
+    width: 50%;
+    background-size: cover;
+    background-position: center;
+    margin: 20px;
+    display: flex;
+    align-items: center ;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+.menHero-main a {
+    text-decoration: none;
+    font-size: xx-large;
+    color: black;
+    border: 1px solid black;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.menHero-main a:hover {
+    transform: scale(1.25);
+    rotate: -5deg;
+}
+
+.womenHero-main {
+    background-image: url("../../assets/womenHero.jpg");
+    height: 600px;
+    width: 50%;
+    background-size: cover;
+    background-position: center;
+    margin: 20px;
+    display: flex;
+    align-items: center ;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+.womenHero-main a {
+    text-decoration: none;
+    font-size: xx-large;
+    color: black;
+    border: 1px solid black;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.womenHero-main a:hover {
+    transform: scale(1.25);
+    rotate: -5deg;
+}
+
+.main-option {
+    display: flex;
+}

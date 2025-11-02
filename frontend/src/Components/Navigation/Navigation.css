@@ -1,0 +1,86 @@
+.nav {
+    position: fixed;          /* ✅ Fixes navbar */
+    top: 0;
+    left: 0;
+    width: 100%;              /* ✅ Full width */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #fff;   /* ✅ Ensure background covers content behind */
+    z-index: 1000;            /* ✅ Keeps navbar on top of other elements */
+    padding: 10px 0;          /* ✅ Optional: add some breathing space */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Optional: subtle shadow */
+}
+
+.nav-titles {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-titles a {
+    text-decoration: none; 
+    color: grey;
+    font-size: medium;
+}
+
+.nav-titles hr {
+    color: red;
+    margin-top: 5px;
+}
+
+.logoimg {
+    height: 60px;
+}
+
+.login-cart {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login-btn {
+    width: 120px;
+    height: 40px;
+    background-color: #fff;
+    border: 1px solid grey;
+    border-radius: 20px;
+    color: grey;
+    font-size: medium;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-btn:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.cart-logo {
+    height: 30px;
+    cursor: pointer;
+}
+
+.cart-logo:hover {
+    transform: scale(1.25);
+    transition: 0.3s;
+}
+
+/* ✅ Add top padding to your main content container so it doesn't go behind the navbar */
+body {
+    padding-top: 80px; /* adjust according to your navbar height */
+}
+
+.cart-content {
+    width: 20px;
+    background-color: red;
+    border-radius: 50%;
+    position : absolute;
+    top: 10%;
+    right: 11%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

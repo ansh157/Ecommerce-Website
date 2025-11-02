@@ -1,0 +1,23 @@
+.sale-banner-main {
+    background: linear-gradient(to right, white, yellow);
+    height: 400px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.sale-img img{
+    height: 350px;
+    border-radius: 20px;
+}
+
+.sale-text h2 {
+    font-size: 100px;
+}
+
+.sale-text p {
+    color: red;
+    font-size: 30px;
+}
